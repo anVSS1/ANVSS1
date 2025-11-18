@@ -9,7 +9,7 @@
 ## 🚀 About Me  
 I’m Anass — AI engineer, data scientist, and big-data enthusiast. I focus on building **intelligent, scalable, and unique systems** that combine **ML, NLP, knowledge graphs, and real-time analytics**.  
 
-💡 *Fun fact:* Coffee-powered AI tinkerer ☕ | Trilingual: Arabic / French / English  
+💡 Trilingual: Arabic / French / English  
 
 ---
 
@@ -17,12 +17,9 @@ I’m Anass — AI engineer, data scientist, and big-data enthusiast. I focus on
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/XGBoost-FF7F00?style=for-the-badge&logo=xgboost&logoColor=white"/>
   <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FAISS-0A0A0A?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
 ---
