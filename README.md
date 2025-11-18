@@ -59,11 +59,6 @@ I’m Anass — AI engineer, data scientist, and big-data enthusiast. I focus on
 
 ---
 
-## 👀 Visitors
-<p align="center">
-  <img src="https://profile-counter.glitch.me/ANVSS1/count.svg" width="200" />
-</p>
-
 <p align="center">
   <b>Thanks for visiting — explore my top projects or reach out to collaborate on unique AI solutions.</b>
 </p>
