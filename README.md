@@ -1,7 +1,7 @@
 <h1 align="center">✨ Hi, I'm Anass — AI Engineer & Data Scientist ✨</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=22&duration=2500&pause=800&color=4AA8FF&center=true&vCenter=true&width=650&lines=AI+Engineer+%7C+Data+Scientist;Master's+in+Big+Data+%26+Analytics;Building+Unique+AI+Solutions;Exploring+NLP%2C+Graph+AI%2C+Predictive+Analytics" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=22&duration=2500&pause=800&color=4AA8FF&center=true&vCenter=true&width=650&lines=AI+Engineer+%7C+Data+Scientist;Master's+in+Business+Intelligence+And+Big+Data+%26+Analytics;Building+Unique+AI+Solutions;Exploring+NLP%2C+Graph+AI%2C+Predictive+Analytics" />
 </p>
 
 ---
