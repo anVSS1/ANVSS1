@@ -12,7 +12,7 @@ I’m Anass — AI engineer, data scientist, and big-data enthusiast. I focus on
 I’m currently pursuing my **Master’s in Big Data & Analytics**, specializing in scalable AI architectures.  
 
 💡 Trilingual: Arabic / French / English  
-🔗 **Looking for opportunities in AI, NLP, Graph ML, or MLOps — open to collaborations and challenging projects.**
+🔗 **Looking for opportunities in AI, NLP, Graph ML, Data Science, or Data Analysis — open to collaborations and challenging projects.**
 
 ---
 
