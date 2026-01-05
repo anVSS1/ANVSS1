@@ -1,19 +1,11 @@
-<div align="center">
-  <h1 align="center">✨ Hi, I'm Anass — AI Engineer & Data Scientist ✨</h1>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=550&lines=Architecting+Intelligent+Systems;Master's+in+BI+and+Big+Data+Analytics;Fine-Tuning+LLMs+%26+Building+RAGs;Advanced+Power+BI+Dashboards" alt="Typing SVG" />
-  </a>
-</div>
-
-<br />
 
 ---
 
 ### 🚀 **Mission Status**
-I’m **Anass** (anVSS1) — an AI Engineer and Data Scientist specializing in **Machine Learning**, **NLP**, and **Business Intelligence**. I bridge the gap between complex AI models and actionable business insights.
+I'm **Anass** (anVSS1) — an AI Engineer and Data Scientist specializing in **Machine Learning**, **NLP**, and **Business Intelligence**. I bridge the gap between complex AI models and actionable business insights.
 
-* 🎓 **Currently:** Master’s in **Business Intelligence & Big Data Analytics** @ Université Chouaïb Doukkali (Class of 2026).
+* 🎓 **Currently:** Master's in **Business Intelligence & Big Data Analytics** @ Université Chouaïb Doukkali (Class of 2026).
 * 🧠 **Focus:** Retrieval-Augmented Generation (RAG), Natural Language Processing (NLP), and Predictive Analytics.
 * 📊 **Specialty:** Transforming raw data into ROI with **Power BI** and **Advanced ML**.
 * 💡 **Languages:** Arabic, French, English.
@@ -49,6 +41,7 @@ I’m **Anass** (anVSS1) — an AI Engineer and Data Scientist specializing in *
 
 | Project | Key Tech Stack |
 | :--- | :--- |
+| [**🎓 PeerNet++ **](https://github.com/anVSS1/PeerNet) ⭐ | **AI-Powered Academic Review System:** Multi-provider orchestration with Gemini 2.0/2.5, Groq Llama 3.1, plagiarism detection, custom reviewer builder, and blockchain audit trails. <br/> `Gemini API` `Groq` `MongoDB` `Flask-SocketIO` `DSPy` |
 | [**🧪 Scientific Article Rec.**](https://github.com/anVSS1/Scientific-Article-Recommender) | **Hybrid Engine:** Combines Ontology-based Knowledge Graphs with Collaborative Filtering. <br/> `Neo4j` `Python` `Flask` |
 | [**📚 Scopus Chatbot**](https://github.com/anVSS1/Scopus-Research-Chatbot) | **Semantic Search:** Indexes 4,000+ papers using SPECTER embeddings + FAISS vector search. <br/> `FAISS` `Transformers` `NLP` |
 | [**📈 Revealing Insights**](https://github.com/anVSS1/PFA) | **End-to-End BI:** Customer Churn prediction, Segmentation, and Demand Forecasting dashboard. <br/> `Power BI` `Prophet` `XGBoost` |
