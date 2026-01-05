@@ -41,7 +41,7 @@ I'm **Anass** (anVSS1) — an AI Engineer and Data Scientist specializing in **M
 
 | Project | Key Tech Stack |
 | :--- | :--- |
-| [**🎓 PeerNet++ **](https://github.com/anVSS1/PeerNet) ⭐ | **AI-Powered Academic Review System:** Multi-provider orchestration with Gemini 2.0/2.5, Groq Llama 3.1, plagiarism detection, custom reviewer builder, and blockchain audit trails. <br/> `Gemini API` `Groq` `MongoDB` `Flask-SocketIO` `DSPy` |
+| [**🎓 PeerNet++**](https://github.com/anVSS1/PeerNet) ⭐ | **AI-Powered Academic Review System:** Multi-provider orchestration with Gemini 2.0/2.5, Groq Llama 3.1, plagiarism detection, custom reviewer builder, and blockchain audit trails. <br/> `Gemini API` `Groq` `MongoDB` `Flask-SocketIO` `DSPy` |
 | [**🧪 Scientific Article Rec.**](https://github.com/anVSS1/Scientific-Article-Recommender) | **Hybrid Engine:** Combines Ontology-based Knowledge Graphs with Collaborative Filtering. <br/> `Neo4j` `Python` `Flask` |
 | [**📚 Scopus Chatbot**](https://github.com/anVSS1/Scopus-Research-Chatbot) | **Semantic Search:** Indexes 4,000+ papers using SPECTER embeddings + FAISS vector search. <br/> `FAISS` `Transformers` `NLP` |
 | [**📈 Revealing Insights**](https://github.com/anVSS1/PFA) | **End-to-End BI:** Customer Churn prediction, Segmentation, and Demand Forecasting dashboard. <br/> `Power BI` `Prophet` `XGBoost` |
