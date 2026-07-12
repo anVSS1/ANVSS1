@@ -1,7 +1,3 @@
-
-
----
-
 ### 🚀 **Mission Status**
 I'm **Anass** (anVSS1) — an AI Engineer and Data Scientist specializing in **Machine Learning**, **NLP**, and **Business Intelligence**. I bridge the gap between complex AI models and actionable business insights.
 
@@ -18,7 +14,8 @@ I'm **Anass** (anVSS1) — an AI Engineer and Data Scientist specializing in **M
 
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   
   <br/>
 
@@ -29,8 +26,8 @@ I'm **Anass** (anVSS1) — an AI Engineer and Data Scientist specializing in **M
   
   <br/>
 
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 
 </div>
@@ -41,6 +38,7 @@ I'm **Anass** (anVSS1) — an AI Engineer and Data Scientist specializing in **M
 
 | Project | Key Tech Stack |
 | :--- | :--- |
+| [**🛸 Poseidon-Swarm**](https://github.com/anVSS1/Poseidon-Swarm) ⭐ | **Autonomous Swarm Coordination & Tactical Dashboard:** Multi-agent reinforcement learning (MAPPO) under a Dec-POMDP framework for maritime Search & Rescue. Integrates YOLO11s+SAHI vision, sub-millisecond leeway prediction (ONNX), a FastAPI backend, and an interactive React.js HUD dashboard. <br/> `MAPPO` `PyTorch` `ONNX Runtime` `FastAPI` `React` `YOLO11s` `Leaflet` |
 | [**🎓 PeerNet++**](https://github.com/anVSS1/PeerNet) ⭐ | **AI-Powered Academic Review System:** Multi-provider orchestration with Gemini 2.0/2.5, Groq Llama 3.1, plagiarism detection, custom reviewer builder, and blockchain audit trails. <br/> `Gemini API` `Groq` `MongoDB` `Flask-SocketIO` `DSPy` |
 | [**🧪 Scientific Article Rec.**](https://github.com/anVSS1/Scientific-Article-Recommender) | **Hybrid Engine:** Combines Ontology-based Knowledge Graphs with Collaborative Filtering. <br/> `Neo4j` `Python` `Flask` |
 | [**📚 Scopus Chatbot**](https://github.com/anVSS1/Scopus-Research-Chatbot) | **Semantic Search:** Indexes 4,000+ papers using SPECTER embeddings + FAISS vector search. <br/> `FAISS` `Transformers` `NLP` |
